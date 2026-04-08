@@ -1,35 +1,66 @@
 # Inspect Wheels Mobile Automation
 
-**Project Overview**
-This project contains automated test scripts for the Inspect Wheels mobile application.  
-It is built using Python with pytest framework to validate different functionalities of the application.
+# Project Overview
 
-**Tech Stack**
-- Python
-- Pytest
-- Appium
+This project is designed to automate testing of the Inspect Wheels mobile application.
+It uses Python along with pytest and Selenium/Appium to validate mobile app functionalities and ensure application quality.
 
-**Project Structure**
-- tests/ → contains all test cases
-- pages/ → page object classes for reusable methods
-- utils/ → utility functions (if applicable)
-- requirements.txt → project dependencies
-- pytest.ini → pytest configuration
-- reports/ or allure-report/ → test execution reports
+The framework is structured using the Page Object Model (POM) design pattern for better maintainability and reusability of test scripts.
 
-**How to Run the Project**
+# Tech Stack
 
-1. Install dependencies:
-   pip install -r requirements.txt
+* **Programming Language:** Python
+* **Automation Tools:** Selenium / Appium
+* **Testing Framework:** Pytest
+* **Design Pattern:** Page Object Model (POM)
+* **Reporting:** Allure Reports (if configured)
 
-2. Execute test cases:
-   pytest
+# Project Structure
 
-3. (Optional) Run with detailed report:
-   pytest --alluredir=reports
+Inspect-Wheels-Mobile-Automation/
 
-**Reports**
-After execution, reports will be generated in the reports/allure-report folder.
+├── tests/              # Test cases for mobile application
+├── pages/              # Page Object classes
+├── utils/              # Helper and utility functions
+├── requirements.txt    # Project dependencies
+├── pytest.ini          # Pytest configuration
+├── reports/            # Test execution reports
+└── allure-report/      # Allure generated reports
 
-**Author**
-Ramya
+# Key Features
+
+* Automated mobile application testing
+* Reusable Page Object Model structure
+* Pytest-based execution and assertions
+* Easy-to-maintain test scripts
+* Support for report generation
+
+# How to Execute Tests
+
+1. Install Dependencies
+
+pip install -r requirements.txt
+
+2. Run Test Cases
+
+pytest
+
+3. Generate Allure Report (Optional)
+
+pytest --alluredir=reports
+allure serve reports
+
+# Reporting
+
+Test execution reports are generated in the reports or allure-report folder for better analysis of results.
+
+# Future Enhancements
+
+* Integration with CI/CD tools (e.g., Jenkins)
+* Parallel execution support
+* Enhanced reporting and logging
+* Cross-device/mobile testing improvements
+
+# Author
+
+**Ramya**
